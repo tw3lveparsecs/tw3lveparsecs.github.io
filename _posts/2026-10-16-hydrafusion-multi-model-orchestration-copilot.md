@@ -8,7 +8,7 @@ image: assets/images/posts/2026-10-16-hydrafusion-multi-model-orchestration-copi
 featured_image: assets/images/posts/2026-10-16-hydrafusion-multi-model-orchestration-copilot/feature_image.png
 author: AJ Bajada
 toc: true
-featured: true
+featured: false
 mermaid: true
 description: "My hands on experience with HydraFusion and HydraFusion Max in GitHub Copilot, how they tackle model fatigue and when to use each option."
 ---
